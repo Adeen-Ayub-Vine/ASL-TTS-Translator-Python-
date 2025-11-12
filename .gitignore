@@ -1,0 +1,5 @@
+*.zip
+Dependencies.txt
+dataset/
+venv/
+model/
